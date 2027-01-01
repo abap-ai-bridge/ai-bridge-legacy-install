@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "version": "0.1.0",
+  "rootLanguageVersion": "AC",
+  "repositories": [
+    {
+      "name": "Tool Base",
+      "url": "https://github.com/abap-ai-bridge/ai-bridge-base",
+      "package": "ZAIB_BASE",
+      "optional": false,
+      "dependsOn": [],
+      "description": "tools, authorization, audit"
+    },
+    {
+      "name": "MCP Server",
+      "url": "https://github.com/abap-ai-bridge/ai-bridge-mcp",
+      "package": "ZAIB_MCP",
+      "optional": false,
+      "dependsOn": [
+        "Tool Base"
+      ],
+      "description": "MCP protocol"
+    },
+    {
+      "name": "Agent",
+      "url": "https://github.com/abap-ai-bridge/ai-bridge-agent",
+      "package": "ZAIB_AGENT",
+      "optional": false,
+      "dependsOn": [
+        "Tool Base"
+      ],
+      "description": "ABAP calls a language model"
+    },
+    {
+      "name": "Older Releases",
+      "url": "https://github.com/abap-ai-bridge/ai-bridge-legacy",
+      "package": "ZAIB_LEGACY",
+      "optional": false,
+      "dependsOn": [
+        "Tool Base",
+        "MCP Server",
+        "Agent"
+      ],
+      "description": "SICF, SAP GUI reports"
+    },
+    {
+      "name": "On-Premise",
+      "url": "https://github.com/abap-ai-bridge/ai-bridge-onprem",
+      "package": "ZAIB_ONPREM",
+      "optional": true,
+      "dependsOn": [
+        "Tool Base",
+        "Agent"
+      ],
+      "description": "destination and API key"
+    }
+  ],
+  "packages": [
+    {
+      "name": "ZAIB_LEGACY_HTTP",
+      "parent": "ZAIB_LEGACY",
+      "languageVersion": "NAC",
+      "description": "AI Bridge: HTTP Entry Point (SICF)"
+    },
+    {
+      "name": "ZAIB_LEGACY_ADMIN",
+      "parent": "ZAIB_LEGACY",
+      "languageVersion": "NAC",
+      "description": "AI Bridge: Maintenance in SAP GUI"
+    },
+    {
+      "name": "ZAIB_LEGACY_AGENT",
+      "parent": "ZAIB_LEGACY",
+      "languageVersion": "NAC",
+      "description": "AI Bridge Agent: Maintenance in SAP GUI"
+    },
+    {
+      "name": "ZAIB_AGENT_ONPREM",
+      "parent": "ZAIB_ONPREM",
+      "languageVersion": "NAC",
+      "description": "AI Bridge Agent: Destination and API Key (not Cloud)"
+    }
+  ]
+}

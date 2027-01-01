@@ -1,6 +1,6 @@
 # ABAP AI Bridge: Installation for older releases
 
-Installs the [ABAP AI Bridge](https://github.com/abap-ai-bridge/ai-bridge-base) without Fiori, with an SICF service and reports for SAP GUI. This repository holds only the [description](installer/installation-descriptor.json) for the [abapgit-installation-kit](https://github.com/brandeis-consulting/abapgit-installation-kit), no ABAP code.
+Installs the [ABAP AI Bridge](https://github.com/abap-ai-bridge/ai-bridge) without Fiori, with an SICF service and reports for SAP GUI. This repository holds only the [description](installer/installation-descriptor.json) for the [abapgit-installation-kit](https://github.com/brandeis-consulting/abapgit-installation-kit), no ABAP code.
 
 **Status: neither the bridge nor this installation has ever run on a release below 2023.** We have no such system. In development, not for production. Start in a sandbox.
 
@@ -32,7 +32,7 @@ Why activation can fail from 7.55 to 7.57: the shared repositories are made for 
 
 Then continue with the [HTTP entry point and the reports](https://github.com/abap-ai-bridge/ai-bridge-legacy#http-entry-point) and, if you chose it, the [setup for a model](https://github.com/abap-ai-bridge/ai-bridge-onprem#setup).
 
-Demos and the tools for test users are not part of it, because they do not belong in a productive system. See [all repositories](https://github.com/abap-ai-bridge/ai-bridge-base#repositories).
+Demos and the tools for test users are not part of it, because they do not belong in a productive system. See [all repositories](https://github.com/abap-ai-bridge/ai-bridge#all-repositories).
 
 ## License
 
